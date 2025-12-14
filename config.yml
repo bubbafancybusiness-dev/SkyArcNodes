@@ -1,0 +1,336 @@
+# ArcNodes plugin configuration
+# Each node includes:
+#  - display-name: name shown on the node item
+#  - default-block: block placed when node is created
+#  - generated-block: block that appears when node has generated
+#  - generation-time-seconds: seconds between generation cycles
+#  - item-lore: list of lines shown on the node item (multiline support)
+#  - drops: list of possible drops (material, amount, name, lore, enchanted, chance, commands)
+#  - messages: per-node messages overriding global defaults
+#  - limit-default: per-player placement limit for this node
+nodes:
+  stone:
+    display-name: "&7&lStone Resource Node"
+    default-block: COBBLESTONE
+    generated-block: STONE
+    generation-time-seconds: 20
+    item-lore:
+      - "&7This node generates stone, which can"
+      - "&7be mined and sold in &f/shop"
+      - ""
+      - "&f&lInformation:"
+      - "&8• &7Generation Time | &620 &7Seconds"
+      - "&8• &7Default Place Limit | &616 &7Nodes"
+    drops:
+      - material: STONE_BUTTON
+        amount: 1
+        name: "&7&lStone Fragment"
+        lore:
+          - "&7A fragment gathered from a special stone!"
+          - "&eYou can sell this in &6/shop"
+        enchanted: true
+        chance: 100.0
+        commands: []
+    messages:
+      cannot-place: "&c&lSkyArc &8• &cYou cannot place stone nodes yet!"
+      cannot-break: "&c&lSkyArc &8• &cSneak + left click to pick this node up!"
+      removed-message: "&b&lSkyArc &8• &7You have successfully picked up this node!"
+      limit-reached: "&c&lSkyArc &8• &cYou cannot place any more stone nodes!"
+    limit-default: 16
+
+  wood:
+    display-name: "&3&lWood Resource Node"
+    default-block: OAK_PLANKS
+    generated-block: OAK_LOG
+    generation-time-seconds: 20
+    item-lore:
+      - "&7This node generates oak logs, which can"
+      - "&7be mined and sold in &f/shop"
+      - ""
+      - "&f&lInformation:"
+      - "&8• &7Generation Time | &620 &7Seconds"
+      - "&8• &7Default Place Limit | &616 &7Nodes"
+    drops:
+      - material: OAK_BUTTON
+        amount: 1
+        name: "&3&lWood Fragment"
+        lore:
+          - "&7A fragment gathered from a special log!"
+          - "&eYou can sell this in &6/shop"
+        enchanted: true
+        chance: 100.0
+        commands: []
+    messages:
+      cannot-place: "&c&lSkyArc &8• &cYou cannot place wood nodes yet!"
+      cannot-break: "&c&lSkyArc &8• &cSneak + left click to pick this node up!"
+      removed-message: "&b&lSkyArc &8• &7You have successfully picked up this node!"
+      limit-reached: "&c&lSkyArc &8• &cYou cannot place any more wood nodes!"
+    limit-default: 16
+
+  coal:
+    display-name: "&8&lCoal Resource Node"
+    default-block: COAL_ORE
+    generated-block: COAL_BLOCK
+    generation-time-seconds: 25
+    item-lore:
+      - "&7This node generates coal blocks, which can"
+      - "&7be mined and sold in &f/shop"
+      - ""
+      - "&f&lInformation:"
+      - "&8• &7Generation Time | &625 &7Seconds"
+      - "&8• &7Default Place Limit | &613 &7Nodes"
+    drops:
+      - material: CHARCOAL
+        amount: 1
+        name: "&8&lCoal Fragment"
+        lore:
+          - "&7A fragment gathered from a special coal ore!"
+          - "&eYou can sell this in &6/shop"
+        enchanted: true
+        chance: 100.0
+        commands: []
+    messages:
+      cannot-place: "&c&lSkyArc &8• &cYou cannot place coal nodes yet!"
+      cannot-break: "&c&lSkyArc &8• &cSneak + left click to pick this node up!"
+      removed-message: "&b&lSkyArc &8• &7You have successfully picked up this node!"
+      limit-reached: "&c&lSkyArc &8• &cYou cannot place any more coal nodes!"
+    limit-default: 13
+
+  iron:
+    display-name: "&f&lIron Resource Node"
+    default-block: IRON_ORE
+    generated-block: IRON_BLOCK
+    generation-time-seconds: 25
+    item-lore:
+      - "&7This node generates iron blocks, which can"
+      - "&7be mined and sold in &f/shop"
+      - ""
+      - "&f&lInformation:"
+      - "&8• &7Generation Time | &625 &7Seconds"
+      - "&8• &7Default Place Limit | &613 &7Nodes"
+    drops:
+      - material: IRON_INGOT
+        amount: 1
+        name: "&f&lIron Fragment"
+        lore:
+          - "&7A fragment gathered from a special iron ore!"
+          - "&eYou can sell this in &6/shop"
+        enchanted: true
+        chance: 100.0
+        commands: []
+    messages:
+      cannot-place: "&c&lSkyArc &8• &cYou cannot place iron nodes yet!"
+      cannot-break: "&c&lSkyArc &8• &cSneak + left click to pick this node up!"
+      removed-message: "&b&lSkyArc &8• &7You have successfully picked up this node!"
+      limit-reached: "&c&lSkyArc &8• &cYou cannot place any more iron nodes!"
+    limit-default: 13
+
+  copper:
+    display-name: "&6&lIron Resource Node"
+    default-block: COPPER_ORE
+    generated-block: COPPER_BLOCK
+    generation-time-seconds: 30
+    item-lore:
+      - "&7This node generates copper blocks, which can"
+      - "&7be mined and sold in &f/shop"
+      - ""
+      - "&f&lInformation:"
+      - "&8• &7Generation Time | &630 &7Seconds"
+      - "&8• &7Default Place Limit | &611 &7Nodes"
+    drops:
+      - material: COPPER_INGOT
+        amount: 1
+        name: "&6&lCopper Fragment"
+        lore:
+          - "&7A fragment gathered from a special copper ore!"
+          - "&eYou can sell this in &6/shop"
+        enchanted: true
+        chance: 100.0
+        commands: []
+    messages:
+      cannot-place: "&c&lSkyArc &8• &cYou cannot place copper nodes yet!"
+      cannot-break: "&c&lSkyArc &8• &cSneak + left click to pick this node up!"
+      removed-message: "&b&lSkyArc &8• &7You have successfully picked up this node!"
+      limit-reached: "&c&lSkyArc &8• &cYou cannot place any more copper nodes!"
+    limit-default: 11
+
+  gold:
+    display-name: "&e&lGold Resource Node"
+    default-block: GOLD_ORE
+    generated-block: GOLD_BLOCK
+    generation-time-seconds: 30
+    item-lore:
+      - "&7This node generates gold blocks, which can"
+      - "&7be mined and sold in &f/shop"
+      - ""
+      - "&f&lInformation:"
+      - "&8• &7Generation Time | &630 &7Seconds"
+      - "&8• &7Default Place Limit | &611 &7Nodes"
+    drops:
+      - material: GOLD_INGOT
+        amount: 1
+        name: "&e&lGold Fragment"
+        lore:
+          - "&7A fragment gathered from a special gold ore!"
+          - "&eYou can sell this in &6/shop"
+        enchanted: true
+        chance: 100.0
+        commands: []
+    messages:
+      cannot-place: "&c&lSkyArc &8• &cYou cannot place gold nodes yet!"
+      cannot-break: "&c&lSkyArc &8• &cSneak + left click to pick this node up!"
+      removed-message: "&b&lSkyArc &8• &7You have successfully picked up this node!"
+      limit-reached: "&c&lSkyArc &8• &cYou cannot place any more gold nodes!"
+    limit-default: 11
+
+  redstone:
+    display-name: "&4&lRedstone Resource Node"
+    default-block: REDSTONE_ORE
+    generated-block: REDSTONE_BLOCK
+    generation-time-seconds: 35
+    item-lore:
+      - "&7This node generates redstone blocks, which can"
+      - "&7be mined and sold in &f/shop"
+      - ""
+      - "&f&lInformation:"
+      - "&8• &7Generation Time | &635 &7Seconds"
+      - "&8• &7Default Place Limit | &69 &7Nodes"
+    drops:
+      - material: REDSTONE
+        amount: 1
+        name: "&4&lRedstone Fragment"
+        lore:
+          - "&7A fragment gathered from a special redstone ore!"
+          - "&eYou can sell this in &6/shop"
+        enchanted: true
+        chance: 100.0
+        commands: []
+    messages:
+      cannot-place: "&c&lSkyArc &8• &cYou cannot place redstone nodes yet!"
+      cannot-break: "&c&lSkyArc &8• &cSneak + left click to pick this node up!"
+      removed-message: "&b&lSkyArc &8• &7You have successfully picked up this node!"
+      limit-reached: "&c&lSkyArc &8• &cYou cannot place any more redstone nodes!"
+    limit-default: 9
+
+  lapis:
+    display-name: "&9&lLapis Resource Node"
+    default-block: LAPIS_ORE
+    generated-block: LAPIS_BLOCK
+    generation-time-seconds: 35
+    item-lore:
+      - "&7This node generates lapis blocks, which can"
+      - "&7be mined and sold in &f/shop"
+      - ""
+      - "&f&lInformation:"
+      - "&8• &7Generation Time | &635 &7Seconds"
+      - "&8• &7Default Place Limit | &69 &7Nodes"
+    drops:
+      - material: LAPIS_LAZULI
+        amount: 1
+        name: "&4&lLapis Fragment"
+        lore:
+          - "&7A fragment gathered from a special lapis ore!"
+          - "&eYou can sell this in &6/shop"
+        enchanted: true
+        chance: 100.0
+        commands: []
+    messages:
+      cannot-place: "&c&lSkyArc &8• &cYou cannot place lapis nodes yet!"
+      cannot-break: "&c&lSkyArc &8• &cSneak + left click to pick this node up!"
+      removed-message: "&b&lSkyArc &8• &7You have successfully picked up this node!"
+      limit-reached: "&c&lSkyArc &8• &cYou cannot place any more lapis nodes!"
+    limit-default: 9
+
+  diamond:
+    display-name: "&b&lDiamond Resource Node"
+    default-block: DIAMOND_ORE
+    generated-block: DIAMOND_BLOCK
+    generation-time-seconds: 40
+    item-lore:
+      - "&7This node generates diamond blocks, which can"
+      - "&7be mined and sold in &f/shop"
+      - ""
+      - "&f&lInformation:"
+      - "&8• &7Generation Time | &640 &7Seconds"
+      - "&8• &7Default Place Limit | &67 &7Nodes"
+    drops:
+      - material: DIAMOND
+        amount: 1
+        name: "&b&lDiamond Fragment"
+        lore:
+          - "&7A fragment gathered from a special diamond ore!"
+          - "&eYou can sell this in &6/shop"
+        enchanted: true
+        chance: 100.0
+        commands: []
+    messages:
+      cannot-place: "&c&lSkyArc &8• &cYou cannot place diamond nodes yet!"
+      cannot-break: "&c&lSkyArc &8• &cSneak + left click to pick this node up!"
+      removed-message: "&b&lSkyArc &8• &7You have successfully picked up this node!"
+      limit-reached: "&c&lSkyArc &8• &cYou cannot place any more diamond nodes!"
+    limit-default: 7
+
+  emerald:
+    display-name: "&a&lEmerald Resource Node"
+    default-block: EMERALD_ORE
+    generated-block: EMERALD_BLOCK
+    generation-time-seconds: 50
+    item-lore:
+      - "&7This node generates emerald blocks, which can"
+      - "&7be mined and sold in &f/shop"
+      - ""
+      - "&f&lInformation:"
+      - "&8• &7Generation Time | &650 &7Seconds"
+      - "&8• &7Default Place Limit | &65 &7Nodes"
+    drops:
+      - material: EMERALD
+        amount: 1
+        name: "&a&lEmerald Fragment"
+        lore:
+          - "&7A fragment gathered from a special emerald ore!"
+          - "&eYou can sell this in &6/shop"
+        enchanted: true
+        chance: 100.0
+        commands: []
+    messages:
+      cannot-place: "&c&lSkyArc &8• &cYou cannot place emerald nodes yet!"
+      cannot-break: "&c&lSkyArc &8• &cSneak + left click to pick this node up!"
+      removed-message: "&b&lSkyArc &8• &7You have successfully picked up this node!"
+      limit-reached: "&c&lSkyArc &8• &cYou cannot place any more emerald nodes!"
+    limit-default: 7
+
+# Global default messages (used when a node doesn't define its own)
+messages:
+  sneak-to-break: "&cYou may not remove this node. Sneak to pick it up."
+  removed-node: "&aRemoved node and returned it to your inventory."
+  limit-reached: "&cYou have reached the placement limit for {node}."
+
+# Defaults for autosave and generation scheduler
+autosave-interval-seconds: 60
+generation-check-interval-ticks: 20
+
+# Database optional backend (set enabled: true to use DB instead of YAML files)
+database:
+  enabled: false
+  type: "sqlite"
+  sqlite:
+    file: "data/arcnodes.db"
+  mysql:
+    host: "localhost"
+    port: 3306
+    database: "arcnodes"
+    user: "root"
+    password: "password"
+  pool:
+    maximumPoolSize: 5
+    minimumIdle: 1
+    connectionTimeoutMs: 30000
+
+# Performance tuning
+performance:
+  chunk-load-stagger-per-tick: 20
+
+# Data storage files (relative to plugin folder)
+data-files:
+  nodes: data/nodes.yml
+  limits: data/limits.yml

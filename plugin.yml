@@ -1,0 +1,24 @@
+name: SkyArcNodes
+main: com.bubbafancy.arcnodes.ArcNodesPlugin
+version: 1.0.0
+api-version: 1.20
+description: "SkyArcNodes - configurable node generator plugin"
+commands:
+  arcnodes:
+    description: "SkyArcNodes main command (subcommands: give, addlimit, reload)"
+    usage: "/<command> <give|addlimit|reload> ..."
+permissions:
+  arcnodes.give:
+    description: Allows giving node items
+    default: op
+  arcnodes.addlimit:
+    description: Allows adjusting player's node limit
+    default: op
+  arcnodes.reload:
+    description: Allows reloading the plugin config
+    default: op
+  arcnodes.admin:
+    description: All admin permissions
+    default: op
+softdepend:
+  - WorldGuard
